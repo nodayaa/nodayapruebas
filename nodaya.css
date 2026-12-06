@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+     font-family: 'Bodoni Moda',sans-serif;
+     background-color: rgb(255, 254, 252);
+}
+
+.informacion{
+    display: flex;
+    background-color: black;
+    height: 80px;
+    color: #ffffff;
+    font-size: medium;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.semititulo{
+    display: flex;
+    width: 400px;
+    height: 60px;
+    align-items: center;
+    justify-content: center;
+}
+.info_general{
+   display: flex;
+   width: 650px;
+   height: 60px;
+   justify-content: space-around;
+   align-items: center;
+}
